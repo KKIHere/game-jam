@@ -230,23 +230,30 @@ public class Story {
     }
     public void baaa(){
         g.f.setText(
-            "You brace your shoulder against the door and throw your weight onto the key. The brass groans, and then the silver key snaps off in the lock with a sharp, bright ping.\n" + //
+            "You brace your shoulder against the door and throw your weight onto the key.\n"+
+            "The brass groans, and then the silver key snaps off in the lock with a sharp, bright ping.\n" + //
             "The lock begins to glow, then to hum. You pull at the door, but it won't move. Below you, the clock ticks faster and faster.\n" + //
-            "At midnight, the third bell rings by itself. The sound goes through the tower like a blade, and the iron stairs beneath you come apart, one step after another.");
+            "At midnight, the third bell rings by itself.\n"+
+            "The sound goes through the tower like a blade, and the iron stairs beneath you come apart, one step after another.");
         g.fin("Locked Out");
     }
     public void baab(){
         g.f.setText(
-            "You shove open a narrow window and crawl out onto the gallery, a ring of rusted iron railing around the top of the tower. The storm hits you like a fist. Rain and spray whip across the platform, and far below, the sea hammers the rocks.\n" + //
-            "Through the glass, you can see the lamp room, the great lens, and the bell hanging in its center. If you can just reach the other window along the rail...\n" + //
+            "You shove open a narrow window and crawl out onto the gallery, a ring of rusted iron railing around the top of the tower.\n"+ 
+            "The storm hits you like a fist. Rain and spray whip across the platform, and far below, the sea hammers the rocks.\n" + //
+            "Through the glass, you can see the lamp room, the great lens, and the bell hanging in its center.\n"+
+            "If you can just reach the other window along the rail...\n" + //
             "The railing gives way under your hand. For a moment you're hanging in the dark with nothing beneath your feet but the roar of the sea.");
         g.fin("Swept Away");
     }
     public void bbaa(){
         g.res.setText(
-            "You pull the rags tight and twist the wire down hard. The bell shivers, then goes still. The whisper lets out a breath it must have been holding for years.\n" + //
-            "\"I am the third bell's voice,\" it says. \"Marrow bound me here so I could not ring. But the lamp room is where I belong. The cellar key opens the hatch below the lens. Take me there, and the sea can be sent away.\"\n" + //
-            "The cracked clock face swings open, and the bell's small iron clapper drops into your palm, cold and heavy. The hatch in the floor is still open, and the salt air rises from it, patient and cold.");
+            "You pull the rags tight and twist the wire down hard. The bell shivers, then goes still.\n"+ 
+            "The whisper lets out a breath it must have been holding for years.\n" + //
+            "\"I am the third bell's voice,\" it says. \"Marrow bound me here so I could not ring.\n"+
+            "But the lamp room is where I belong. The cellar key opens the hatch below the lens. Take me there, and the sea can be sent away.\"\n" + //
+            "The cracked clock face swings open, and the bell's small iron clapper drops into your palm, cold and heavy.\n"+
+            "The hatch in the floor is still open, and the salt air rises from it, patient and cold.");
         g.stat("the bell's iron clapper");
         g.c1.setText("Take the hatch down and find the lock the cellar key opens");
         g.c2.setText("Stay and ask the whisper what the sea wants");
@@ -255,16 +262,21 @@ public class Story {
     }
     public void bbab(){
         g.f.setText(
-            "You lower yourself through the hatch and down a rusted ladder. At the bottom, cold water laps at your boots. It's a cellar, low and vaulted, and the walls drip with something darker than seawater.\n" + //
-            "On the far wall, a lock the size of your hand glints in the dark, and your small iron key fits it perfectly. But the water around your ankles is rising, quickly, and above you, the clock begins to toll.\n" + //
+            "You lower yourself through the hatch and down a rusted ladder. At the bottom, cold water laps at your boots.\n"+
+            "It's a cellar, low and vaulted, and the walls drip with something darker than seawater.\n" + //
+            "On the far wall, a lock the size of your hand glints in the dark, and your small iron key fits it perfectly.\n"+ 
+            "But the water around your ankles is rising, quickly, and above you, the clock begins to toll.\n" + //
             "TOLL. The second bell. TOLL. The third. The hatch slams shut, and the cellar fills from the floor to the ceiling.");
         g.fin("Drowned in the Cellar");
     }
     public void aaaaa(){
         g.res.setText(
-            "You push the door and step into the lamp room. It's a circle of glass and brass, wind howling against the windows, the great lens turning slowly though no one has wound it.\n"+
-            "In the center, hanging from a black iron beam, is the third bell. It's taller than you, its bronze dark with salt, a thin crack running down one side.\n" + //
-            "Beyond the glass, the sea presses against the tower like a hand, and something vast moves inside it. The bell hums, and the hum becomes a voice you feel in your teeth: \"A keeper's light for a keeper's lock.\"\n" + //
+            "You push the door and step into the lamp room.\n"+ 
+            "It's a circle of glass and brass, wind howling against the windows, the great lens turning slowly though no one has wound it.\n"+
+            "In the center, hanging from a black iron beam, is the third bell.\n"+ 
+            "It's taller than you, its bronze dark with salt, a thin crack running down one side.\n" + //
+            "Beyond the glass, the sea presses against the tower like a hand, and something vast moves inside it.\n"+
+            "The bell hums, and the hum becomes a voice you feel in your teeth: \"A keeper's light for a keeper's lock.\"\n" + //
             "Your lantern flame leans toward the bell, trembling, as if it wants to go. Behind you, the door swings shut.");
         g.c1.setText("Offer the lantern's flame to the bell");
         g.c2.setText("Smash the bell before it can take your light");
@@ -275,12 +287,15 @@ public class Story {
         g.f.setText(
             "You sit on the top step with the lantern in your lap and listen to the storm. Far below, the clock ticks, and you count each tick. 11:58. 11:59.\n" + //
             "Marrow's voice drifts up the stairwell, thinner each time: \"Go in, keeper. Go in.\" Then it's gone.\n" + //
-            "At midnight, the bell rings by itself, a single note that flattens the storm to silence. The door slams shut. The lantern goes dark. The bell asked its question, and nobody was there to answer.");
+            "At midnight, the bell rings by itself, a single note that flattens the storm to silence.\n"+ 
+            "The door slams shut. The lantern goes dark. The bell asked its question, and nobody was there to answer.");
         g.fin();
     }
     public void ababa(){
         g.res.setText(
-            "You sit on the step and open the logbook. The final page isn't a warning. It's a letter: \"Tobias, if you can hear me, the bells are not locks to keep you out. They are the way home. Ring all three together, and the sea will let you go.\"\n" + //
+            "You sit on the step and open the logbook. The final page isn't a warning.\n"+
+            "It's a letter: \"Tobias, if you can hear me, the bells are not locks to keep you out.\n"+ 
+            "They are the way home. Ring all three together, and the sea will let you go.\"\n" + //
             "Below it, in a different, shakier hand: \"Whoever finds this, say his name at the third bell.\"\n" + //
             "The lantern flame bends over the page as if it's listening. Far below, the iron door begins to buckle, and the climb ahead has never looked so short.");
         g.c1.setText("Climb to the lamp room and read the name aloud to the bell");
@@ -290,16 +305,21 @@ public class Story {
     }
     public void ababb(){
         g.f.setText(
-            "You take the stairs at a run, the logbook bouncing against your ribs, unread. The iron door gives way behind you with a scream of metal, and something heavy begins to climb.\n" + //
-            "You burst into the lamp room at 11:59. The bell hangs in front of you, humming, and you don't know what it wants. The rope is the only thing in reach, so you grab it and pull.\n" + //
+            "You take the stairs at a run, the logbook bouncing against your ribs, unread.\n"+
+            "The iron door gives way behind you with a scream of metal, and something heavy begins to climb.\n" + //
+            "You burst into the lamp room at 11:59. The bell hangs in front of you, humming, and you don't know what it wants.\n"+
+            "The rope is the only thing in reach, so you grab it and pull.\n" + //
             "The bell rings once, too early, with nothing said and nothing offered. The sea answers.");
         g.fin("Too Soon");
     }
     public void bbaaa(){
         g.res.setText(
-            "You climb down the ladder, the water cold at your ankles but not rising. When you sweep your hand along the wall, the small key finds a lock you couldn't see before.\n"+
+            "You climb down the ladder, the water cold at your ankles but not rising.\n"+ 
+            "When you sweep your hand along the wall, the small key finds a lock you couldn't see before.\n"+
             "A narrow iron door swings open onto a ladder hidden inside the tower wall, its rungs worn smooth by years of someone climbing them.\n" + //
-            "You climb for what feels like forever. At the top, a trapdoor. You push it up and you're standing under the great lens in the lamp room, with the third bell above you, its mouth open and empty. The clapper in your hand grows warm.\n" + //
+            "You climb for what feels like forever. At the top, a trapdoor.\n"+
+            "You push it up and you're standing under the great lens in the lamp room, with the third bell above you, its mouth open and empty.\n"+
+            "The clapper in your hand grows warm.\n" + //
             "\"Please,\" the whisper says from the clapper itself. \"Midnight is minutes away.\"");
         g.c1.setText("Fit the clapper into the bell and ring it at midnight");
         g.c2.setText("Throw the clapper out the window into the sea");
@@ -308,52 +328,67 @@ public class Story {
     }
     public void bbaab(){
         g.f.setText(
-            "The whisper is quiet for a long time. Then: \"The sea wants a keeper. It always has. Marrow gave it years, but never his whole life, and it has been hungry ever since.\"\n" + //
+            "The whisper is quiet for a long time. Then: \"The sea wants a keeper. It always has.\n"+
+            "Marrow gave it years, but never his whole life, and it has been hungry ever since.\"\n" + //
             "You open your mouth to answer. Before you can, the wire around the bell snaps with a sound like a gunshot, and the rags fall away in a heap.\n" + //
             "The bell rings the third time, and the floor drops away beneath the clock.");
         g.fin();
     }
     public void aaaaaa(){
         g.f.setText(
-            "You hold out the lantern and open its little glass door. The flame leaps out, golden and willing, and sinks into the crack in the bell. The crack closes like a healing wound.\n" + //
-            "The bell rings one pure note, and the storm hears it. The sea draws back from the glass, wave by wave, until the tower stands in moonlight. The great lens catches fire without a hand, and its beam sweeps out across the water.\n" + //
+            "You hold out the lantern and open its little glass door.\n"+ 
+            "The flame leaps out, golden and willing, and sinks into the crack in the bell. The crack closes like a healing wound.\n" + //
+            "The bell rings one pure note, and the storm hears it. The sea draws back from the glass, wave by wave, until the tower stands in moonlight.\n"+
+            "The great lens catches fire without a hand, and its beam sweeps out across the water.\n" + //
             "Marrow stands at the top of the stairs, whole for a moment, his coat dry. \"Thank you, keeper,\" he says, and then he's gone.\n" + //
-            "In the morning, a fishing boat finds an island with a lighthouse that has been dark for forty years, now lit. On the base of the lantern, under E. Marrow, Keeper, a second name has appeared. It's yours.");
+            "In the morning, a fishing boat finds an island with a lighthouse that has been dark for forty years, now lit.\n"+ 
+            "On the base of the lantern, under E. Marrow, Keeper, a second name has appeared. It's yours.");
         g.fin("Ending: The Keeper's Light");
     }
     public void aaaaab(){
         g.f.setText(
-            "You swing the lantern with both hands. The brass strikes the crack and the bell splits open like an egg. A sound comes out of it, not a ring but a long, sorrowful breath.\n" + //
-            "The windows burst inward. The sea pours in, cold and total, and the lantern goes dark in your hand. The ticking stops, and you finally understand what it was counting.");
+            "You swing the lantern with both hands. The brass strikes the crack and the bell splits open like an egg.\n"+ 
+            "A sound comes out of it, not a ring but a long, sorrowful breath.\n" + //
+            "The windows burst inward. The sea pours in, cold and total, and the lantern goes dark in your hand.\n"+
+            "The ticking stops, and you finally understand what it was counting.");
         g.fin("Ending: The Sea Wins");
     }
     public void ababaa(){
         g.f.setText(
             "You climb the last steps and walk to the bell, the logbook shaking in your hands. \"Tobias,\" you read aloud. \"Tobias Marrow. Come home.\"\n" + //
             "The bell doesn't ring. It sings. Three notes, one after another, one for each bell, even the broken ones, as if they have all been waiting to ring together.\n" + //
-            "The sea rises against the glass, and in it you see not a monster but a young man, pale and smiling, standing in the water. A wave folds around him like a coat and carries him up into the dawn, and the water goes still.\n" + //
-            "On the stairs behind you, a warm hand rests on your shoulder. \"You are the best keeper this lighthouse has ever had,\" Marrow says. \"Stay or go as you like. The bells will keep.\"\n" + //
+            "The sea rises against the glass, and in it you see not a monster but a young man, pale and smiling, standing in the water.\n" +
+            "A wave folds around him like a coat and carries him up into the dawn, and the water goes still.\n" + //
+            "On the stairs behind you, a warm hand rests on your shoulder.\n"+ 
+            "\"You are the best keeper this lighthouse has ever had,\" Marrow says. \"Stay or go as you like. The bells will keep.\"\n" + //
             "At sunrise, all three bells ring on their own, and they ring every morning after.");
         g.fin("Secret Ending: Home");
     }
     public void ababab(){
         g.f.setText(
             "You hold the page to the lantern flame. The paper catches, curls, and drifts to the floor as ash.\n" + //
-            "In the lamp room, the bell waits, humming. You say nothing. At midnight, it rings once, a clear note with no name in it, and the sea listens for something it recognizes. It hears nothing.\n" + //
-            "The water retreats, but the sea takes the bell's voice with it. The lighthouse stands silent from that night on, and sometimes, in storms, you hear someone far below saying a name you never learned.");
+            "In the lamp room, the bell waits, humming. You say nothing.\n"+
+            "At midnight, it rings once, a clear note with no name in it, and the sea listens for something it recognizes.\n"+ 
+            "It hears nothing.\n" + //
+            "The water retreats, but the sea takes the bell's voice with it.\n"+
+            "The lighthouse stands silent from that night on, and sometimes, in storms, you hear someone far below saying a name you never learned.");
         g.fin("Bittersweet Ending: The Lost Name");
     }
     public void bbaaaa(){
         g.f.setText(
-            "You lift the clapper into the bell, and it seats with a deep, satisfied click. The whisper comes out of the metal now, loud and joyful: \"Thank you.\"\n" + //
-            "At midnight, you pull the rope. The bell rings, warm and enormous, and the sound carries for miles. The sea hears it and loosens its grip, and the storm breaks apart over the water.\n" + //
-            "At dawn, the lighthouse stands clear against a pale sky, its voice restored. When you pass the bell, it hums, and the whisper says, \"Good morning, keeper.\"");
+            "You lift the clapper into the bell, and it seats with a deep, satisfied click.\n"+ 
+            "The whisper comes out of the metal now, loud and joyful: \"Thank you.\"\n" + //
+            "At midnight, you pull the rope. The bell rings, warm and enormous, and the sound carries for miles.\n" +
+            "The sea hears it and loosens its grip, and the storm breaks apart over the water.\n" + //
+            "At dawn, the lighthouse stands clear against a pale sky, its voice restored.\n"+ 
+            "When you pass the bell, it hums, and the whisper says, \"Good morning, keeper.\"");
         g.fin("Good Ending: The Third Bell");
     }
     public void bbaaab(){
         g.f.setText(
             "You hurl the clapper through the window, and it vanishes into the dark water. The whisper screams, a thin cry that the wind tears away.\n" + //
-            "The bell goes mute, with nothing to ring it and no voice to speak for it. Midnight passes. The sea rises, patient and cold, and fills the tower floor by floor, until the great lens is the last light beneath the waves.");
+            "The bell goes mute, with nothing to ring it and no voice to speak for it.\n"+
+            "Midnight passes. The sea rises, patient and cold, and fills the tower floor by floor, until the great lens is the last light beneath the waves.");
         g.fin("Ending: Silence");
     }
 
