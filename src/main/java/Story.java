@@ -4,7 +4,7 @@ public class Story {
         this.g=g;
     }
 
-        public void a(){
+    public void a(){
         g.res.setText(
             "You scoop up the brass lantern. It's heavier than it looks, and the glass is fogged with salt and age.\n"+
             "When you turn it over, you find a name scratched into the base: E. Marrow, Keeper.\n" + //
