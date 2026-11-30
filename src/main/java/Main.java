@@ -9,12 +9,13 @@ public class Main extends App {
     Story story = new Story(this);
     Button restartBtn = new Button("Play again");
     Label res = new Label("");
+    Label f = new Label("");
     Button c1 = new Button("");
     Button c2 = new Button("");
     Label stat = new Label("Inventory:"+"\nhealth: 3"+"\n\nWhat Do You Do?");
     Label endRes = new Label("hi");
     Column gameScreen = new Column(20, res,stat,c1,c2);
-    Column endScreen = new Column(20, endRes, restartBtn);
+    Column endScreen = new Column(20,f,endRes,restartBtn);
     @Override public void settings() { 
         title("THE LANTERN KEEPER'S SECRET");
         padding(70); 
@@ -57,7 +58,10 @@ public class Main extends App {
         endRes.setText("\n\nTHE END");
     show(endScreen);
     }
-
+    public void fin(String str){
+        endRes.setText("\n\nTHE END\n"+str);
+    show(endScreen);
+    }
     public void start(){
         stat(3,"");
         res.setText("You wake up on a cold stone floor. Above you, a cracked ceiling lets in a thin beam of moonlight.\n"+
